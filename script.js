@@ -24,6 +24,12 @@ const projects = [
         folder: 'delicopak/',
     },
     {
+        title: 'Halton Visual Message Thrower',
+        description: 'Is a NOT tiny api that can throw messages to the user in a visual way, with colors and styles.',
+        tags: ['halton-series', 'message', 'visual'],
+        folder: 'halton-message/test.html',
+    },
+    {
         title: 'Coming Soon',
         description: null,
         tags: ['next', 'launch'],

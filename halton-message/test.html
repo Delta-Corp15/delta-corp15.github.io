@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+</head>
+<body>
+    <h1>Test</h1>
+    <script src="api.js"></script>
+    <textarea name="viewer" id="v" cols="80" rows="30">// Ejemplo 1: Prompt + Alert
+const name = new HaltonPrompt("What's your name?", "Name Question");
+name.nick = "name-prompt";
+name.send();
+
+(async () => {
+    const response = await name.obtain();
+    const r = new HaltonAlert(`Oh, so... Hello, ${response ? response + "!" : "unknown one."}`, "Greeting");
+    r.nick = "greeting-alert";
+    r.send();
+
+    // Ejemplo 2: Confirm + Warn / Error + uso de APIData.logo
+    const confirm = new HaltonConfirm("Do you want to see the library info?", "Confirm Info");
+    confirm.nick = "info-confirm";
+    confirm.send();
+    const showInfo = await confirm.obtain();
+
+    if (showInfo) {
+        const info = new HaltonWarn(`APIData.logo is ${typeof APIData !== "undefined" ? APIData.logo : "not defined"}`, "API Info");
+        info.nick = "api-info-warn";
+        info.send();
+    } else {
+        const error = new HaltonError("You chose not to see the info.", "Rejected");
+        error.nick = "info-error";
+        error.send();
+    }
+})();
+
+</textarea><br>
+    <pre id="outer"></pre><br>
+    <button type="button" onclick="outer.textContent = eval(v.value);">Exec</button>
+    <table>
+        <tr>
+            <th>
+                APIData: object
+            </th>
+            <td>
+                logo: string
+            </td>
+        </tr>
+        <tr>
+            <th>
+                HaltonError: constructor
+            </th>
+            <td>
+                constructor: function
+            </td>
+            <td>
+                data: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                nick: string
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                send: function
+            </td>
+        </tr>
+        <tr>
+            <th>
+                HaltonWarn: constructor
+            </th>
+            <td>
+                constructor: function
+            </td>
+            <td>
+                data: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                nick: string
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                send: function
+            </td>
+        </tr>
+        <tr>
+            <th>
+                HaltonAlert: constructor
+            </th>
+            <td>
+                constructor: function
+            </td>
+            <td>
+                data: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                nick: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                send: function
+            </td>
+        </tr>
+        <tr>
+            <th>
+                HaltonPrompt: constructor
+            </th>
+            <td>
+                constructor: function
+            </td>
+            <td>
+                data: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                nick: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                send: function
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                obtain: string-promise-function
+            </td>
+        </tr>
+        <tr>
+            <th>
+                HaltonConfirm: constructor
+            </th>
+            <td>
+                constructor: function
+            </td>
+            <td>
+                data: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>
+                nick: string !!
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                send: function
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                obtain: boolean-promise-function
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
