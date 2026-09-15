@@ -1,0 +1,261 @@
+h1, h2, h3, h4, h5, h6, span.audio {
+    font-family: 'Audiowide', sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    cursor: url('./assets/Images/cursor.svg') 3 3, auto;
+    font-family: 'Sarpanch', sans-serif;
+    background: radial-gradient(circle at top left, hsl(0, 0%, 33%), hsl(0, 0%, 20%));
+    color: white;
+    text-shadow: 2px 2px 2px black;
+}
+
+button {
+    font-family: 'Sarpanch', sans-serif;
+    color: white;
+    cursor: url('./assets/Images/cursor.svg') 3 3, auto;
+    background: linear-gradient(to bottom, hsl(189, 100%, 50%), hsl(241, 100%, 50%), hsl(212, 100%, 50%));
+    box-shadow: 
+        inset 2px 2px 2px hsla(0, 0%, 100%, 0.329),
+        inset -2px -2px 2px hsla(0, 0%, 0%, 0.377),
+        5px 5px 2px hsla(0, 0%, 0%, 0.507);
+    border-radius: 5px;
+    padding: 7.5px 15px;
+    margin: 5px;
+    text-shadow: 2px 2px 2px black;
+    border: none;
+}
+
+button:active {
+    box-shadow: 
+        inset -2px -2px 2px hsla(0, 0%, 100%, 0.329),
+        inset 2px 2px 2px hsla(0, 0%, 0%, 0.377),
+        2px 2px 2px hsla(0, 0%, 0%, 0.507);
+}
+
+#homepage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('./assets/Images/Gemini_Generated_Image_v1ghevv1ghevv1gh.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#homepage #panel {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    right: 30%;
+    bottom: 25px;
+    padding: 10px;
+    overflow: auto;
+}
+
+#homepage #badge {
+    position: absolute;
+    top: 25px;
+    left: 70%;
+    right: 25px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#homepage #badge #badge-text {
+    font-size: 24px;
+}
+
+#homepage #badge #badge-logo {
+    width: 128px;
+    height: 128px;
+    border-radius: 32px;
+    corner-shape: squircle;
+}
+
+#editor #board-e #panel {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    width: auto;
+    height: auto;
+    translate: -50% 0;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#editor #board-e svg#board {
+    background: white;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    border-radius: 24px;
+    corner-shape: squircle;
+    cursor: url('./assets/Images/pen-tool-svgrepo-com.svg') 5 5, auto;
+}
+
+#editor #board-e #board-shadow {
+    background: radial-gradient(
+        circle at top left,
+        transparent,
+        hsla(0, 0%, 0%, 0.432)
+    );
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    right: 100px;
+    bottom: 100px;
+    border-radius: 24px;
+    corner-shape: squircle;
+    border: 3px solid black;
+    pointer-events: none;
+}
+
+#window-buttons {
+    font-size: 24px;
+    padding: 10px;
+    background: hsla(0, 0%, 100%, 0.5);
+    position: fixed;
+    top: 0;
+    right: 0;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+    border-bottom-left-radius: 24px;
+    corner-shape: squircle;
+}
+
+#markdown {
+    position: fixed;
+    top: 60px;
+    left: 60px;
+    right: 66.66%;
+    bottom: 60px;
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 24px;
+    corner-shape: squircle;
+    padding: 12px;
+    font-family: 'JetBrains Mono';
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 15px;
+    background: hsl(0, 0%, 13%);
+    color: white;
+    resize: none;
+    border: none;
+    cursor: url('./assets/Images/cursor-text-svgrepo-com.svg') 8 8, auto;
+}
+
+#md-output {
+    position: fixed;
+    top: 60px;
+    left: 33.33%;
+    right: 60px;
+    bottom: 60px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    corner-shape: squircle;
+    padding: 12px;
+    overflow-y: scroll;
+}
+
+#md-output pre {
+    border-radius: 24px;
+    corner-shape: squircle;
+    padding: 12px;
+    font-family: 'JetBrains Mono';
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 15px;
+    background: hsl(0, 0%, 13%);
+    color: white;
+    border: none;
+}
+
+#md-output code {
+    border-radius: 12px;
+    corner-shape: squircle;
+    padding: 3px;
+    font-family: 'JetBrains Mono';
+    font-size: 15px;
+    font-weight: 900;
+    line-height: 15px;
+    background: hsl(0, 0%, 13%);
+    color: white;
+    border: none;
+}
+
+#md-output img {
+    border-radius: 24px;
+    corner-shape: squircle;
+}
+
+#nbtb {
+    position: fixed;
+    bottom: 60px;
+    left: 50%;
+    translate: -50% 50%;
+    padding: 10px;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 32px;
+    height: 32px;
+    background-image: url('./assets/Images/sw.svg');
+    background-size: cover;
+    cursor: url('./assets/Images/cursor.svg') 3 3, auto;
+}
+
+input[type="checkbox"]:checked {
+    filter: hue-rotate(120deg);
+    transform: rotate(180deg);
+}
+
+input[type="color"] {
+    border: none;
+    cursor: url('./assets/Images/cursor.svg') 3 3, auto;
+}
+
+label {
+    cursor: url('./assets/Images/cursor.svg') 3 3, auto;
+}
+
+.liquid {
+    background: hsla(0, 0%, 100%, 0.082);
+    box-shadow: 
+        inset 2px 2px 2px hsla(0, 0%, 100%, 0.329),
+        inset -2px -2px 2px hsla(0, 0%, 0%, 0.377),
+        5px 5px 2px hsla(0, 0%, 0%, 0.507);
+    backdrop-filter: blur(7.5px);
+    border-radius: 24px;
+    corner-shape: squircle;
+}
+
+img.icon {
+    height: 28px;
+    filter: 
+        brightness(0)
+        drop-shadow(0 0 2px white)
+        drop-shadow(0 0 2px white)
+        ;
+}
+
+hr {
+    background: linear-gradient(
+        to right,
+        transparent,
+        white 15%,
+        transparent
+    );
+    border: none;
+    height: 4px;
+}

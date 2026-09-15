@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./assets/Styles/font-inject.css">
+    <link rel="shortcut icon" href="./assets/Images/logo.svg" type="image/xml+svg">
+    <script src="./assets/Scripts/marked.umd.js" defer="defer"></script>
+    <script src="script.js" defer="defer"></script>
+    <title>Boarder</title>
+</head>
+<body>
+    <div id="editor">
+        <div id="notebook-e" style="display:none">
+            <textarea id="markdown" spellcheck="none">![](./assets/Images/logo.svg)&NewLine;# Welcome to the Boarder notebook editor&NewLine;- This editor uses the markdown sintax.&NewLine;- And the Marked.js lib (credits on that)</textarea>
+            <div id="md-output" class="liquid"></div>
+            <div id="nbtb" class="liquid">
+                <button id="1">Title 1</button>
+                <button id="2">Title 2</button>
+                <button id="3">Title 3</button>
+                <button id="B">Bold</button>
+                <button id="I">Italic</button>
+                <button id="P">Image</button>
+                <button id="A">List</button>
+                <button id="S">Separator</button>
+                <button onclick="clearNB();">Clear</button>
+            </div>
+        </div>
+        <div id="board-e" style="display:none">
+            <div id="panel" class="liquid">    
+                <input type="checkbox" name="enclose" id="enclose">
+                <label for="enclose">Enclose?</label>
+                &NonBreakingSpace;
+                <input type="checkbox" name="fill" id="fill">
+                <label for="fill">Fill?</label>
+                &NonBreakingSpace;
+                &NonBreakingSpace;
+                <input type="color" name="color" id="color">
+                &NonBreakingSpace;
+                <label for="color">Color</label>
+                &NonBreakingSpace;
+                <button id="clear-board">Clear</button>
+                &NonBreakingSpace;
+                <button id="undo-board">Undo</button>
+            </div>
+            <svg id="board"></svg>
+            <div id="board-shadow"></div>
+        </div>
+    </div>
+    <div id="homepage">
+        <div id="panel" class="liquid">
+            <h1>Importer / Exporter</h1>
+            <details>
+                <summary>
+                    <img src="./assets/Images/notepad-bold-svgrepo-com.svg" alt="" class="icon">
+                    <span class="audio">Notebook</span>
+                </summary>
+                <button onclick="loadMD();">
+                    <img src="./assets/Images/file-import-svgrepo-com.svg" alt="" class="icon">
+                    <br>Import
+                </button>
+                <button onclick="saveMD();">
+                    <img src="./assets/Images/save-file-svgrepo-com.svg" alt="" class="icon">
+                    <br>Save / Export
+                </button>
+                <button onclick="newNB();">
+                    <img src="./assets/Images/file-new-svgrepo-com.svg" alt="" class="icon">
+                    <br>New
+                </button>
+            </details>
+            <hr>
+            <details>
+                <summary>
+                    <img src="./assets/Images/whiteboard-svgrepo-com.svg" alt="" class="icon">
+                    <span class="audio">Whiteboard</span>
+                </summary>
+                <button id="import-board">
+                    <img src="./assets/Images/file-import-svgrepo-com.svg" alt="" class="icon">
+                    <br>Import
+                </button>
+                <button id="save-board">
+                    <img src="./assets/Images/save-file-svgrepo-com.svg" alt="" class="icon">
+                    <br>Save / Export
+                </button>
+                <button onclick="interfaceSetting('none', 'none', 'block'); clearBTN.onclick();">
+                    <img src="./assets/Images/file-new-svgrepo-com.svg" alt="" class="icon">
+                    <br>New
+                </button>
+            </details>
+        </div>
+        <div id="badge">
+            <img src="./assets/Images/logo.svg" alt="" id="badge-logo">
+            <span class="audio" id="badge-text">Boarder</span>
+        </div>
+    </div>
+    <div id="window-buttons">
+        <span onclick="interfaceSetting('block', 'none', 'none');">🖫</span>
+        &NonBreakingSpace;
+        <span onclick="location.reload();">⟳</span>
+        &NonBreakingSpace;
+        <span onclick="window.close();">✘</span>
+    </div>
+</body>
+</html>

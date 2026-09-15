@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>webFS Library Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        .container {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px 5px 5px 0;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #output {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #e9ecef;
+            border-left: 4px solid #28a745;
+            font-family: monospace;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>webFS Library Demonstration</h1>
+    
+    <div class="container">
+        <h2>1. Download Library</h2>
+        <p>Click the button below to download the core library script.</p>
+        <!-- Button to download index.js -->
+        <a href="index.js" download="index.js">
+            <button>Download index.js</button>
+        </a>
+    </div>
+
+    <div class="container">
+        <h2>2. Test webFS Operations</h2>
+        <p>This interactive example creates a virtual file named <strong>demo.txt</strong> inside the root folder <strong>C:</strong>, writes a message into it, reads the content back, and allows you to export it to your computer.</p>
+        
+        <button onclick="runVirtualDemo()">1. Create, Write & Read File</button>
+        <button onclick="downloadVirtualFile()">2. Export Virtual File</button>
+
+        <div id="output"></div>
+    </div>
+
+    This site was made by an AI: Google Gemini Pro 3.1
+
+    <!-- Referencing the library file verbatim -->
+    <script src="index.js"></script>
+
+    <script>
+        function runVirtualDemo() {
+            const outputDiv = document.getElementById("output");
+            outputDiv.style.display = "block";
+
+            try {
+                // Creating a file in the "C:" directory using the webFS library
+                webFS.createFile("demo.txt", "C:");
+                
+                // Writing string content to the newly created file[cite: 1]
+                webFS.writeFile("demo.txt", "C:", "Hello! This text was written using the webFS library in the browser.");
+                
+                // Reading the content back from the file to prove it was saved[cite: 1]
+                const readContent = webFS.readFile("demo.txt", "C:");
+                
+                outputDiv.style.borderLeftColor = "#28a745";
+                outputDiv.innerHTML = "<strong>Success! Read from demo.txt:</strong><br><br>" + readContent;
+            } catch (error) {
+                outputDiv.style.borderLeftColor = "#dc3545";
+                outputDiv.innerHTML = "<strong>Error:</strong> " + error.message + " <br><br><em>(Note: The file might already exist. Refresh the page to reset the virtual file system).</em>";
+            }
+        }
+
+        function downloadVirtualFile() {
+            try {
+                // Exports the file so the browser downloads it[cite: 1]
+                webFS.exportFile("demo.txt", "C:");
+            } catch (error) {
+                alert("Error: You need to create the file first by clicking the first button!");
+            }
+        }
+    </script>
+</body>
+</html>

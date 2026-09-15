@@ -1,0 +1,55 @@
+@font-face {
+    font-family: 'Audiowide';
+    src: url('./../Fonts/Audiowide/Audiowide-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-Black.ttf') format('truetype');
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Sarpanch';
+    src: url('./../Fonts/Sarpanch/Sarpanch-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('./../Fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('./../Fonts/JetBrains_Mono/JetBrainsMono-Italic-VariableFont_wght.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+}

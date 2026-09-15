@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   viewBox="0 0 16 16"
+   fill="#000000"
+   class="bi bi-cursor-text"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="cursor-text-svgrepo-com.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath2">
+      <rect
+         style="display:inline;opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+         id="rect2"
+         width="16"
+         height="13"
+         x="0"
+         y="1.5"
+         ry="0.046323948" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath3">
+      <rect
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.34994;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="rect4"
+         width="16"
+         height="13.268"
+         x="0"
+         y="1.365" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="34.375"
+     inkscape:cx="8"
+     inkscape:cy="7.9709091"
+     inkscape:window-width="1366"
+     inkscape:window-height="745"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true">
+    <sodipodi:guide
+       position="-1.28,16.116364"
+       orientation="0,-1"
+       id="guide3"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:20.2632px;line-height:20.6853px;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif Bold';writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:4.8851253;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     x="3.9218061"
+     y="14.632728"
+     id="text2"
+     clip-path="url(#clipPath3)"
+     transform="matrix(0.61410912,0,0,0.61410912,3.0348856,3.086741)"><tspan
+       sodipodi:role="line"
+       id="tspan2"
+       x="3.9218061"
+       y="14.632728"
+       style="stroke:#ffffff;stroke-width:4.8851253;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers">I</tspan></text>
+</svg>

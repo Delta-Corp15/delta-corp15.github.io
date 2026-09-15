@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   sodipodi:docname="cursor.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="17.1875"
+     inkscape:cx="15.970909"
+     inkscape:cy="16"
+     inkscape:window-width="1366"
+     inkscape:window-height="745"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <g
+       id="g9"
+       transform="matrix(0.97842899,0,0,0.98264008,0.40040227,0.41663814)">
+      <path
+         style="fill:#ffffff;fill-opacity:1"
+         d="M 6.1070716,21.75 5.2636448,19.5 2.4272075,10.754615 -0.40922977,2.0092298 0.80738448,0.79261552 2.0239987,-0.42399872 12.761999,3.1003506 23.5,6.6247 l 0.309944,2.1143395 0.309944,2.1143395 -4.598929,2.034325 -4.59893,2.034325 L 12.91422,19.461015 10.906411,24 H 8.9284548 6.9504983 Z M 10.494063,19.027032 11.147036,16.054065 14.15059,13.526741 17.154144,10.999416 19.577072,10.3913 22,9.7831839 V 9.1096018 8.4360196 L 12.307852,5.2434909 2.6157045,2.0509621 2.3333333,2.3333333 2.0509621,2.6157045 5.2434909,12.307852 8.4360196,22 h 0.702535 0.7025349 z"
+         id="path10" />
+      <path
+         style="fill:#000000;fill-opacity:1"
+         d="M 5.2434909,12.307852 2.0509621,2.6157045 2.3333333,2.3333333 2.6157045,2.0509621 12.307852,5.2434909 22,8.4360196 V 9.1096018 9.7831839 L 19.577072,10.3913 17.154144,10.999416 14.15059,13.526741 11.147036,16.054065 10.494063,19.027032 9.8410895,22 H 9.1385546 8.4360196 Z"
+         id="path9" />
+    </g>
+  </g>
+</svg>

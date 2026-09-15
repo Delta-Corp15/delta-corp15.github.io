@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="48"
+   height="48"
+   style="background:white"
+   viewBox="0 0 48 48"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="11.458333"
+     inkscape:cx="24"
+     inkscape:cy="24"
+     inkscape:window-width="1366"
+     inkscape:window-height="745"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1">
+    <g
+       id="g2">
+      <path
+         style="fill-opacity:1;fill:#ff0000"
+         d="m 8,36 v -1 h 5 5 v 1 1 H 13 8 Z M 29.71346,30.989248 27.157203,28.978496 25.4352,24.239248 23.713197,19.5 21.745815,17.75 19.778432,16 16.343761,16 12.909091,16 10.454545,18.454545 8,20.909091 V 21.954545 23 H 7 6 L 6,21.423077 6,19.846154 8.9230769,16.923077 11.846154,14 l 4.521159,0 4.52116,0 2.419884,2.25 2.419885,2.25 1.734448,4.791532 1.734448,4.791532 2.453812,1.607799 2.453812,1.6078 3.026229,-2.237388 3.026229,-2.237388 0.67139,0.673128 L 41.5,28.170143 38.694236,30.585072 35.888473,33 h -1.809378 -1.809378 z"
+         id="path3" />
+      <path
+         style="fill-opacity:1;fill:#000000"
+         d="M 4,38 2,36 2,24 2,12 4,10 6,8 l 18,0 18,0 2,2 2,2 v 12 12 l -2,2 -2,2 H 24 6 Z M 42.428571,36.428571 44,34.857143 44,24 44,13.142857 42.428571,11.571429 40.857143,10 H 24 7.1428571 L 5.5714286,11.571429 4,13.142857 4,24 4,34.857143 5.5714286,36.428571 7.1428571,38 H 24 40.857143 Z"
+         id="path2" />
+    </g>
+  </g>
+</svg>

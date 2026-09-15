@@ -30,6 +30,18 @@ const projects = [
         folder: 'halton-message/test.html',
     },
     {
+        title: 'Boarder',
+        description: 'A 2-week-long project that is an *.svg (board) and *.md (notebook) editor made for schools at online classes.',
+        tags: ['board', 'notebook', 'svg', 'md', 'markdown'],
+        folder: 'boarder/',
+    },
+    {
+        title: 'Web File System',
+        description: 'Is a tiny library that simulates a file system in your web RAM. You can add, remove, move and edit files and folders.',
+        tags: ['web', 'fs', 'file-system', 'web-fs'],
+        folder: 'web-fs/',
+    },
+    {
         title: 'Coming Soon',
         description: null,
         tags: ['next', 'launch'],
