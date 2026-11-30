@@ -42,6 +42,12 @@ const projects = [
         folder: 'web-fs/',
     },
     {
+        title: 'Dani Aqua',
+        description: 'Remember the Aqua Interface of macOS X? We brought it here.',
+        tags: ['svg', 'aqua', 'macos-x'],
+        folder: 'daniaqua/',
+    },
+    {
         title: 'Coming Soon',
         description: null,
         tags: ['next', 'launch'],

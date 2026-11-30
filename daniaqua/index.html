@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dani Aqua</title>
+    <script src="Library/.js" type="module" defer></script>
+</head>
+<body>
+    <h1>Dani Aqua - Go back when macOS X was born</h1>
+    <div class="special">
+        <h2>Buttons</h2>
+        <h3>Style 1:</h3>
+        <div class="emphasis">
+            <button>button</button>
+        </div>
+        <h3>Style 2:</h3>
+        <div class="emphasis">
+            <button class="urgent">button.urgent</button>
+        </div>
+        <h3>Style 3:</h3>
+        <div class="emphasis">
+            <button data-snow>button[data-snow]</button>
+        </div>
+        <h3>Style 4:</h3>
+        <div class="emphasis">
+            <button data-snow class="urgent">button[data-snow].urgent</button>
+        </div>
+    </div>
+    <div class="special">
+        <h2>Progresses</h2>
+        <h3>No value</h3>
+        <div class="emphasis">
+            <progress></progress>
+            Please wait...
+        </div>
+        <h3>With value</h3>
+        <div class="emphasis">
+            <progress value="0.618"></progress>
+            61.8%
+        </div>
+    </div>
+    <div class="special">
+        <h2>Ranges</h2>
+        <h3>Normal</h3>
+        <div class="emphasis">
+            <input type="range" name="" id="">
+        </div>
+        <h3>With .measure</h3>
+        <div class="emphasis">
+            <input type="range" name="" id="" class="measure">
+        </div>
+    </div>
+    <div class="special">
+        <h2>Checkboxes</h2>
+        <input type="checkbox" checked name="q" id=""><label for="q">Milk</label><br>
+        <input type="checkbox" name="i" id=""><label for="i">Cabbage</label><br>
+        <input type="checkbox" name="k" id=""><label for="k">Bread</label>
+    </div>
+    <div class="special">
+        <h2>Radios</h2>
+        <input type="radio" name="a" id=""> Pro ($4.99/mo) <br>
+        <input type="radio" name="a" id=""> Max ($9.99/mo) <br>
+        <input type="radio" checked name="a" id=""> Ultra ($14.99/mo)
+    </div>
+    <div class="special">
+        <h2>Cages</h2>
+        <div class="emphasis">
+            <div class="special">.special</div>
+            <div class="emphasis">.emphasis</div>
+        </div>
+    </div>
+    <div class="emphasis">
+        <h2>Downloading API</h2>
+        <button onclick="downloadArchive();" class="urgent">i</button> This API, no matter what, <strong>needs</strong> internet connection. the icon is the download button by the way.
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
